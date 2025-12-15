@@ -207,7 +207,7 @@ export default {
           }
           break
         case 'allow': // テナントの接続上限確認
-          if (100 < self.count + Number(self.form_infos[value_type])) {
+          if (100 < self.count + (Number(self.form_infos[value_type]) - Number(self.origin_infos[value_type]))) {
             result = true
           }
           break
